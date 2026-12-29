@@ -1138,6 +1138,13 @@
       "category": "Java/Spring Boot"
     },
     {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
       "section": "Assessment Questions",
@@ -2137,6 +2144,13 @@
       "category": "Architecture"
     },
     {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
       "section": "Assessment Questions",
@@ -3070,6 +3084,13 @@
       "category": "Architecture"
     },
     {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
       "section": "Assessment Questions",
@@ -3727,6 +3748,20 @@
       "category": "X-Algorithms"
     },
     {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
       "section": "Assessment Questions",
@@ -4092,6 +4127,27 @@
       "category": "Java/Spring Boot"
     },
     {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
       "section": "Assessment Questions",
@@ -4366,6 +4422,20 @@
       "file": "pessimistic-locking.md",
       "section": "Race Condition: Pessimistic Locking",
       "documentTitle": "Pessimistic Locking",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
       "category": "X-SQL"
     }
   ],
@@ -5057,6 +5127,20 @@
       "section": "Event Loop",
       "documentTitle": "JavaScript Concepts",
       "category": "A-Frontend"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tools-autocannon",
@@ -6153,6 +6237,13 @@
       "category": "A-Frontend"
     },
     {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
       "section": "Assessment Questions",
@@ -7222,6 +7313,20 @@
       "section": "8. Fallback `??` / `||`",
       "documentTitle": "react template patterns",
       "category": "A-Frontend"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "this": [
@@ -7504,6 +7609,13 @@
       "section": "RxJS Operators",
       "documentTitle": "RxJS",
       "category": "Angular/Typescript"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "belongs": [
@@ -7554,6 +7666,13 @@
       "section": "`final` vs `finally`",
       "documentTitle": "Java",
       "category": "Java/Spring Boot"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "another": [
@@ -8120,6 +8239,20 @@
       "category": "Architecture"
     },
     {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tape-equilibrium-test-cases",
       "file": "tape-equilibrium.md",
       "section": "Test Cases",
@@ -8474,6 +8607,13 @@
       "category": "Backend"
     },
     {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "valid-24-hour-clock-times-problem",
       "file": "valid-24-hour-clock-times.md",
       "section": "Problem",
@@ -8591,6 +8731,20 @@
       "file": "pessimistic-locking.md",
       "section": "Race Condition: Pessimistic Locking",
       "documentTitle": "Pessimistic Locking",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
       "category": "X-SQL"
     },
     {
@@ -8918,6 +9072,20 @@
       "category": "Java/Spring Boot"
     },
     {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tape-equilibrium-test-cases",
       "file": "tape-equilibrium.md",
       "section": "Test Cases",
@@ -9167,6 +9335,13 @@
       "section": "Suspense",
       "documentTitle": "React Concepts",
       "category": "A-Frontend"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "miss": [
@@ -10125,6 +10300,20 @@
       "section": "Event-Driven Backends",
       "documentTitle": "Solutions Architecture",
       "category": "Architecture"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tape-equilibrium-test-cases",
@@ -11098,6 +11287,20 @@
       "section": "Test Cases",
       "documentTitle": "Binary Gap",
       "category": "X-Algorithms"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "counting": [
@@ -11123,6 +11326,20 @@
       "section": "Test Cases",
       "documentTitle": "Max Counters",
       "category": "X-Algorithms"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "valid": [
@@ -11215,6 +11432,13 @@
       "section": "Message Brokers",
       "documentTitle": "Solutions Architecture",
       "category": "Architecture"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "technical-assessment-3-nodejs-worker-threads",
@@ -11595,6 +11819,20 @@
       "category": "X-Algorithms"
     },
     {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
       "section": "Assessment Questions",
@@ -11770,6 +12008,20 @@
       "section": "When to Use BFS",
       "documentTitle": "Breadth First Search",
       "category": "X-Algorithms"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "problems": [
@@ -12312,6 +12564,13 @@
       "category": "A-Frontend"
     },
     {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "valid-24-hour-clock-times-complexity",
       "file": "valid-24-hour-clock-times.md",
       "section": "Complexity",
@@ -12521,6 +12780,13 @@
       "section": "Conditional Rendering",
       "documentTitle": "React Concepts",
       "category": "A-Frontend"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tools-wcag-21-and-lighthouse",
@@ -12942,6 +13208,20 @@
       "category": "Architecture"
     },
     {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "valid-24-hour-clock-times-problem",
       "file": "valid-24-hour-clock-times.md",
       "section": "Problem",
@@ -12984,6 +13264,13 @@
       "section": "Interview Approach",
       "documentTitle": "Scalability",
       "category": "Java/Spring Boot"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tech-assesments-2026-assessment-questions",
@@ -13100,6 +13387,13 @@
       "section": "Vertically Scale the Backend",
       "documentTitle": "Scalability",
       "category": "Java/Spring Boot"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tech-assesments-2026-assessment-questions",
@@ -14242,6 +14536,20 @@
       "category": "X-SQL"
     },
     {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "sql-join-inner-join",
       "file": "sql-join.md",
       "section": "Inner Join",
@@ -14573,6 +14881,13 @@
       "file": "database-indexing.md",
       "section": "Database Indexing",
       "documentTitle": "Database Indexing",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
       "category": "X-SQL"
     }
   ],
@@ -15384,6 +15699,13 @@
       "section": "Core Property",
       "documentTitle": "DB Transaction",
       "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "applied": [
@@ -15849,6 +16171,13 @@
       "section": "Webhooks",
       "documentTitle": "Solutions Architecture",
       "category": "Architecture"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tech-assesments-2026-assessment-questions",
@@ -17198,6 +17527,27 @@
       "section": "HashMap vs ConcurrentHashMap",
       "documentTitle": "Java",
       "category": "Java/Spring Boot"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "fields": [
@@ -17646,6 +17996,13 @@
       "section": "Execution Contexts",
       "documentTitle": "JavaScript Concepts",
       "category": "A-Frontend"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tech-assesments-2026-assessment-questions",
@@ -21832,6 +22189,13 @@
       "section": "Database Optimization",
       "documentTitle": "N+1 Query Problem",
       "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "join fetch": [
@@ -21890,6 +22254,20 @@
       "file": "n-plus-one.md",
       "section": "Database Optimization",
       "documentTitle": "N+1 Query Problem",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
       "category": "X-SQL"
     },
     {
@@ -22024,6 +22402,13 @@
       "file": "pessimistic-locking.md",
       "section": "Race Condition: Pessimistic Locking",
       "documentTitle": "Pessimistic Locking",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
       "category": "X-SQL"
     }
   ],
@@ -23316,6 +23701,13 @@
       "section": "3. Logical AND `&&`",
       "documentTitle": "react template patterns",
       "category": "A-Frontend"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "iterate": [
@@ -23350,6 +23742,13 @@
       "section": "Pattern Overview",
       "documentTitle": "react template patterns",
       "category": "A-Frontend"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     },
     {
       "id": "tech-assesments-2026-assessment-questions",
@@ -26423,6 +26822,13 @@
       "section": "Vertically Scale the Backend",
       "documentTitle": "Scalability",
       "category": "Java/Spring Boot"
+    },
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
     }
   ],
   "compare": [
@@ -26504,16 +26910,130 @@
       "category": "Java/Spring Boot"
     }
   ],
-  "parent table: `customers`": [
+  "source tables": [
     {
-      "id": "sql-join-parent-table-customers",
-      "file": "sql-join.md",
-      "section": "Parent Table: `customers`",
-      "documentTitle": "SQL Inner Join",
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "category": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "todo": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "tables": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "style": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "grid-template-columns": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "auto-fit": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "minmax": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "column-gap": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
       "category": "X-SQL"
     }
   ],
   "table": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
     {
       "id": "sql-join-parent-table-customers",
       "file": "sql-join.md",
@@ -26545,6 +27065,27 @@
   ],
   "name": [
     {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
       "id": "sql-join-parent-table-customers",
       "file": "sql-join.md",
       "section": "Parent Table: `customers`",
@@ -26555,6 +27096,400 @@
       "id": "sql-join-result",
       "file": "sql-join.md",
       "section": "Result",
+      "documentTitle": "SQL Inner Join",
+      "category": "X-SQL"
+    }
+  ],
+  "personal": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "shopping": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "right": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "tape-equilibrium-test-cases",
+      "file": "tape-equilibrium.md",
+      "section": "Test Cases",
+      "documentTitle": "Tape Equilibrium",
+      "category": "X-Algorithms"
+    },
+    {
+      "id": "tech-assesments-2026-assessment-questions",
+      "file": "tech-assesments-2026.md",
+      "section": "Assessment Questions",
+      "documentTitle": "Technical Assessments 2026",
+      "category": "A- Experiences"
+    }
+  ],
+  "notice": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "todos": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "grid-template-rows": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "subgrid": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "grid-row": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "span": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "align-items": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "min-width": [
+    {
+      "id": "sql-join-traversal-source-tables",
+      "file": "sql-join-traversal.md",
+      "section": "Source Tables",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "left join — keep every category": [
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "produces": [
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "tech-assesments-2026-assessment-questions",
+      "file": "tech-assesments-2026.md",
+      "section": "Assessment Questions",
+      "documentTitle": "Technical Assessments 2026",
+      "category": "A- Experiences"
+    }
+  ],
+  "matches": [
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-result",
+      "file": "sql-join.md",
+      "section": "Result",
+      "documentTitle": "SQL Inner Join",
+      "category": "X-SQL"
+    }
+  ],
+  "fill": [
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "rows": [
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    },
+    {
+      "id": "tech-assesments-2026-assessment-questions",
+      "file": "tech-assesments-2026.md",
+      "section": "Assessment Questions",
+      "documentTitle": "Technical Assessments 2026",
+      "category": "A- Experiences"
+    }
+  ],
+  "twice": [
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "drop": [
+    {
+      "id": "sql-join-traversal-left-join-keep-every-category",
+      "file": "sql-join-traversal.md",
+      "section": "LEFT JOIN — Keep Every Category",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "right join — keep every todo": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "right join": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "drops": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "points": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "steps": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "illustrate": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "choose": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "ensure": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "shown": [
+    {
+      "id": "sql-join-traversal-right-join-keep-every-todo",
+      "file": "sql-join-traversal.md",
+      "section": "RIGHT JOIN — Keep Every Todo",
+      "documentTitle": "SQL JOIN Traversal",
+      "category": "X-SQL"
+    }
+  ],
+  "parent table: `customers`": [
+    {
+      "id": "sql-join-parent-table-customers",
+      "file": "sql-join.md",
+      "section": "Parent Table: `customers`",
       "documentTitle": "SQL Inner Join",
       "category": "X-SQL"
     }
@@ -26712,15 +27647,6 @@
       "category": "X-SQL"
     }
   ],
-  "matches": [
-    {
-      "id": "sql-join-result",
-      "file": "sql-join.md",
-      "section": "Result",
-      "documentTitle": "SQL Inner Join",
-      "category": "X-SQL"
-    }
-  ],
   "non-empty": [
     {
       "id": "tape-equilibrium-problem",
@@ -26744,22 +27670,6 @@
       "section": "Test Cases",
       "documentTitle": "Tape Equilibrium",
       "category": "X-Algorithms"
-    }
-  ],
-  "right": [
-    {
-      "id": "tape-equilibrium-test-cases",
-      "file": "tape-equilibrium.md",
-      "section": "Test Cases",
-      "documentTitle": "Tape Equilibrium",
-      "category": "X-Algorithms"
-    },
-    {
-      "id": "tech-assesments-2026-assessment-questions",
-      "file": "tech-assesments-2026.md",
-      "section": "Assessment Questions",
-      "documentTitle": "Technical Assessments 2026",
-      "category": "A- Experiences"
     }
   ],
   "leftsum": [
@@ -27014,15 +27924,6 @@
     }
   ],
   "undone": [
-    {
-      "id": "tech-assesments-2026-assessment-questions",
-      "file": "tech-assesments-2026.md",
-      "section": "Assessment Questions",
-      "documentTitle": "Technical Assessments 2026",
-      "category": "A- Experiences"
-    }
-  ],
-  "rows": [
     {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
@@ -27638,15 +28539,6 @@
     }
   ],
   "notified": [
-    {
-      "id": "tech-assesments-2026-assessment-questions",
-      "file": "tech-assesments-2026.md",
-      "section": "Assessment Questions",
-      "documentTitle": "Technical Assessments 2026",
-      "category": "A- Experiences"
-    }
-  ],
-  "produces": [
     {
       "id": "tech-assesments-2026-assessment-questions",
       "file": "tech-assesments-2026.md",
