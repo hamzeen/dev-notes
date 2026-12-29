@@ -1,9 +1,11 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import styles from "./category-pills.module.css";
 import SiteHeader from "./site-header";
-import type { KeywordIndex, NoteDocument, SearchRecord } from "./types";
+import { categorySlug, type KeywordIndex, type NoteDocument, type SearchRecord } from "./types";
 
 const normalize = (value: string) =>
     value
@@ -25,6 +27,10 @@ export default function SearchExperience({
     const [activeIndex, setActiveIndex] = useState(0);
     const searchRef = useRef<HTMLInputElement>(null);
     const resultsRef = useRef<HTMLDivElement>(null);
+    const categories = useMemo(
+        () => [...new Set(documents.map((document) => document.category))].sort(),
+        [documents],
+    );
     const results = useMemo(() => {
         const term = normalize(query);
         if (!term) return [];
@@ -149,6 +155,18 @@ export default function SearchExperience({
                         </div>
                     )}
                 </div>
+                {!query && (
+                    <nav className={styles.pills} aria-label="Browse categories">
+                        {categories.map((category) => {
+                            const label = category.replace(/^[a-z]-\s*/i, "");
+                            return (
+                                <Link key={category} href={`/category/${categorySlug(category)}/`}>
+                                    {label.charAt(0).toUpperCase() + label.slice(1)}
+                                </Link>
+                            );
+                        })}
+                    </nav>
+                )}
             </section>
         </main>
     );
