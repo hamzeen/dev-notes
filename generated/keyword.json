@@ -102,6 +102,13 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "jvm-flow-var-local-type-inference",
       "file": "java-core.md",
       "section": "var — Local Type Inference",
@@ -343,9 +350,16 @@
       "category": "Architecture"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -858,6 +872,13 @@
       "category": "Angular/Typescript"
     },
     {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "java-database-optimization",
       "file": "java.md",
       "section": "Database Optimization",
@@ -1066,6 +1087,27 @@
       "section": "Why Transactions Matter",
       "documentTitle": "DB Transaction",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-var-local-type-inference",
@@ -1326,6 +1368,13 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "javascript-event-loop",
       "file": "javascript.md",
       "section": "Event Loop",
@@ -1502,6 +1551,13 @@
       "category": "Backend"
     },
     {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "solutions-architecture-event-driven-backends",
       "file": "solutions-architecture.md",
       "section": "Event-Driven Backends",
@@ -1641,6 +1697,13 @@
       "section": "Angular 22",
       "documentTitle": "Angular",
       "category": "Angular/Typescript"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "technical-assessment-2-technical-assessment-questions",
@@ -2073,6 +2136,20 @@
       "section": "N+1 Query Problem",
       "documentTitle": "Backend Architecture",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-var-local-type-inference",
@@ -2728,6 +2805,13 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "javascript-variable-scope-var-let-and-const",
       "file": "javascript.md",
       "section": "Variable Scope: var, let and const",
@@ -2924,6 +3008,13 @@
       "category": "Angular/Typescript"
     },
     {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "technical-assessment-2-technical-assessment-questions",
       "file": "tech-assessment-2.md",
       "section": "Technical Assessment Questions",
@@ -2963,6 +3054,13 @@
       "section": "Angular 22",
       "documentTitle": "Angular",
       "category": "Angular/Typescript"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-structural-vs-non-structural-modification",
@@ -3046,6 +3144,13 @@
       "category": "Angular/Typescript"
     },
     {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "react-suspense",
       "file": "react.md",
       "section": "Suspense",
@@ -3085,6 +3190,20 @@
       "section": "Angular 22",
       "documentTitle": "Angular",
       "category": "Angular/Typescript"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "react-template-patterns-pattern-overview",
@@ -3303,6 +3422,20 @@
       "section": "Example: Bank Transfer",
       "documentTitle": "DB Transaction",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "technical-assessment-3-explanation",
@@ -3533,6 +3666,34 @@
       "section": "Builder Pattern",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-var-local-type-inference",
@@ -4254,6 +4415,13 @@
       "category": "Angular/Typescript"
     },
     {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "kafka-vs-rabbitmq-quick-decision",
       "file": "kafka-vs-rabbitmq.md",
       "section": "Quick Decision",
@@ -4298,6 +4466,13 @@
       "section": "Angular 22",
       "documentTitle": "Angular",
       "category": "Angular/Typescript"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "java-component-vs-controller",
@@ -4481,6 +4656,13 @@
       "section": "Caching Strategies",
       "documentTitle": "Backend Architecture",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "technical-assessment-3-explanation",
@@ -4866,6 +5048,13 @@
       "category": "Angular/Typescript"
     },
     {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "jvm-flow-structural-vs-non-structural-modification",
       "file": "java-core.md",
       "section": "Structural vs Non-Structural Modification",
@@ -4900,9 +5089,9 @@
       "category": "Angular/Typescript"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -4979,6 +5168,13 @@
       "section": "More Design Patterns",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "solutions-architecture-vertical-scaling",
@@ -5096,6 +5292,13 @@
       "file": "code-challenges.md",
       "section": "6. MaxCounters",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -5313,6 +5516,20 @@
       "section": "Angular 22",
       "documentTitle": "Angular",
       "category": "Angular/Typescript"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "inflight-movies-sort-two-pointer-solution",
@@ -5562,6 +5779,20 @@
       "section": "More Design Patterns",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "design-philosophy-architecture-documents",
@@ -5985,6 +6216,13 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "javascript-execution-contexts",
       "file": "javascript.md",
       "section": "Execution Contexts",
@@ -6181,6 +6419,20 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "technical-assessment-3-6-nodejs-worker-threads",
       "file": "experience-3.md",
       "section": "6. Node.js — Worker Threads",
@@ -6288,9 +6540,9 @@
       "category": "Backend"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -6358,6 +6610,34 @@
       "section": "Example: Bank Transfer",
       "documentTitle": "DB Transaction",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "exposed": [
@@ -6385,9 +6665,16 @@
       "category": "Backend"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -6646,6 +6933,13 @@
       "section": "JWT Authentication",
       "documentTitle": "Authentication & Authorization",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "short-lived": [
@@ -6687,9 +6981,23 @@
       "category": "Architecture"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -6782,6 +7090,27 @@
       "section": "Caching Strategies",
       "documentTitle": "Backend Architecture",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "technical-assessment-3-example",
@@ -6936,6 +7265,20 @@
       "section": "Example: Bank Transfer",
       "documentTitle": "DB Transaction",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "technical-assessment-3-6-nodejs-worker-threads",
@@ -7280,6 +7623,13 @@
       "section": "JWT Authentication",
       "documentTitle": "Authentication & Authorization",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "issuer": [
@@ -7401,6 +7751,27 @@
       "category": "Backend"
     },
     {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-alternative-use-bind-this",
+      "file": "experience-3.md",
+      "section": "Alternative — Use `.bind(this)`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "technical-assessment-3-6-nodejs-worker-threads",
       "file": "experience-3.md",
       "section": "6. Node.js — Worker Threads",
@@ -7508,6 +7879,13 @@
       "section": "JWT Authentication",
       "documentTitle": "Authentication & Authorization",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "authentication & authorization": [
@@ -7548,6 +7926,13 @@
       "file": "code-challenges.md",
       "section": "5. PermMissingElem",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -7883,9 +8268,9 @@
       "category": "Backend"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -8022,6 +8407,13 @@
       "file": "code-challenges.md",
       "section": "2. Compare OCR-Compressed Strings",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
@@ -8198,6 +8590,13 @@
       "section": "More Design Patterns",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "repeated": [
@@ -8357,6 +8756,20 @@
       "section": "Idempotency",
       "documentTitle": "Backend Architecture",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "design-philosophy-solid-principles",
@@ -8574,9 +8987,9 @@
       "category": "Backend"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -8713,6 +9126,20 @@
       "section": "Builder Pattern",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "react-higher-order-component-hoc",
@@ -9098,6 +9525,13 @@
       "category": "xDSA"
     },
     {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "react-rendering-lists-with-map",
       "file": "react.md",
       "section": "Rendering Lists with map",
@@ -9294,6 +9728,13 @@
       "section": "N+1 Query Problem",
       "documentTitle": "Backend Architecture",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "load": [
@@ -9376,6 +9817,13 @@
       "file": "code-challenges.md",
       "section": "1. Valid 24-Hour Clock Times",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -9699,9 +10147,9 @@
       "category": "Backend"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -9901,6 +10349,20 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "inflight-movies-sort-two-pointer-solution",
       "file": "inflight-movies.md",
       "section": "Sort + Two Pointer solution",
@@ -10049,6 +10511,13 @@
       "category": "Backend"
     },
     {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "design-philosophy-best-practices",
       "file": "philosophy.md",
       "section": "Best Practices",
@@ -10143,6 +10612,13 @@
       "section": "Caching Strategies",
       "documentTitle": "Backend Architecture",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "cache": [
@@ -10239,6 +10715,20 @@
       "section": "Caching Strategies",
       "documentTitle": "Backend Architecture",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "invalidation": [
@@ -10495,6 +10985,13 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "java-repository-pattern",
       "file": "java.md",
       "section": "Repository Pattern",
@@ -10598,6 +11095,13 @@
       "file": "code-challenges.md",
       "section": "2. Compare OCR-Compressed Strings",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -10761,6 +11265,13 @@
       "section": "The Flow",
       "documentTitle": "DB Transaction",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-jvm-execution-flow",
@@ -11086,6 +11597,34 @@
       "section": "Stack / LIFO algorithm",
       "documentTitle": "Balanced Brackets",
       "category": "xDSA"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-var-local-type-inference",
@@ -11622,6 +12161,13 @@
       "category": "xDSA"
     },
     {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "technical-assessment-3-6-nodejs-worker-threads",
       "file": "experience-3.md",
       "section": "6. Node.js — Worker Threads",
@@ -11664,6 +12210,13 @@
       "section": "When to Use BFS",
       "documentTitle": "Breadth First Search",
       "category": "xDSA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "nearest": [
@@ -12146,9 +12699,16 @@
       "category": "Architecture"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-explanation",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -12426,6 +12986,34 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "design-philosophy-solid-principles",
       "file": "philosophy.md",
       "section": "SOLID Principles",
@@ -12487,6 +13075,13 @@
       "file": "code-challenges.md",
       "section": "1. Valid 24-Hour Clock Times",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -12582,6 +13177,20 @@
       "file": "code-challenges.md",
       "section": "6. MaxCounters",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -12915,6 +13524,13 @@
       "section": "More Design Patterns",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "text": [
@@ -12947,6 +13563,13 @@
       "section": "2. Compare OCR-Compressed Strings",
       "documentTitle": "Code Challenges",
       "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "letters": [
@@ -12974,6 +13597,13 @@
       "section": "2. Compare OCR-Compressed Strings",
       "documentTitle": "Code Challenges",
       "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "recognized": [
@@ -12998,6 +13628,13 @@
       "file": "code-challenges.md",
       "section": "6. MaxCounters",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
@@ -13457,9 +14094,16 @@
       "category": "QnA"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -13501,9 +14145,16 @@
       "category": "QnA"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -13551,6 +14202,13 @@
       "file": "code-challenges.md",
       "section": "5. PermMissingElem",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
@@ -13610,6 +14268,13 @@
       "file": "code-challenges.md",
       "section": "2. Compare OCR-Compressed Strings",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
@@ -14105,6 +14770,13 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "technical-assessment-3-7-javascript-object-references",
       "file": "experience-3.md",
       "section": "7. JavaScript — Object references",
@@ -14263,6 +14935,13 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "react-template-patterns-pattern-overview",
       "file": "react-template-patterns.md",
       "section": "Pattern Overview",
@@ -14362,6 +15041,13 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "technical-assessment-3-6-nodejs-worker-threads",
       "file": "experience-3.md",
       "section": "6. Node.js — Worker Threads",
@@ -14419,6 +15105,13 @@
       "file": "code-challenges.md",
       "section": "5. PermMissingElem",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -14588,6 +15281,13 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "sliding-window-fixed-size-sliding-window",
       "file": "slide-window.md",
       "section": "Fixed-Size Sliding Window",
@@ -14737,6 +15437,13 @@
       "file": "code-challenges.md",
       "section": "6. MaxCounters",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -14944,6 +15651,27 @@
       "category": "QnA"
     },
     {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "technical-assessment-3-explanation",
       "file": "experience-3.md",
       "section": "Explanation",
@@ -15053,6 +15781,13 @@
       "file": "code-challenges.md",
       "section": "6. MaxCounters",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -15314,6 +16049,20 @@
       "file": "code-challenges.md",
       "section": "6. MaxCounters",
       "documentTitle": "Code Challenges",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
@@ -15689,6 +16438,13 @@
       "section": "Example: Bank Transfer",
       "documentTitle": "DB Transaction",
       "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "alice": [
@@ -16159,6 +16915,13 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "java-final-vs-finally",
       "file": "java.md",
       "section": "`final` vs `finally`",
@@ -16198,6 +16961,20 @@
       "section": "Singleton Pattern",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-structural-vs-non-structural-modification",
@@ -16374,6 +17151,13 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "java-final-vs-finally",
       "file": "java.md",
       "section": "`final` vs `finally`",
@@ -16404,6 +17188,13 @@
       "section": "More Design Patterns",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "technical-assessment-3-7-javascript-object-references",
@@ -16484,6 +17275,13 @@
       "section": "Adapter Pattern",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "javascript-nodejs-threads-and-event-loop",
@@ -16702,6 +17500,13 @@
       "category": "Architecture"
     },
     {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
       "id": "solutions-architecture-rate-limiting",
       "file": "solutions-architecture.md",
       "section": "Rate Limiting",
@@ -16759,9 +17564,9 @@
       "category": "Architecture"
     },
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "5. CORS — Third-party API integration",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -16842,6 +17647,13 @@
       "section": "More Design Patterns",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     }
   ],
   "expects": [
@@ -16860,6 +17672,13 @@
       "section": "More Design Patterns",
       "documentTitle": "Design Patterns",
       "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
     },
     {
       "id": "jvm-flow-structural-vs-non-structural-modification",
@@ -17075,27 +17894,36 @@
       "category": "Architecture"
     }
   ],
-  "question": [
+  "1. `this` in callbacks": [
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-1-this-in-callbacks",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "callbacks": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
-      "id": "technical-assessment-3-key-concepts",
-      "file": "experience-3.md",
-      "section": "Key concepts",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
+      "id": "javascript-closures",
+      "file": "javascript.md",
+      "section": "Closures",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
     },
     {
-      "id": "technical-assessment-1-assessment-questions",
-      "file": "tech-assessment-1.md",
-      "section": "Assessment Questions",
-      "documentTitle": "technical-assessment-1",
-      "category": "QnA"
+      "id": "javascript-event-loop",
+      "file": "javascript.md",
+      "section": "Event Loop",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
     },
     {
       "id": "technical-assessment-2-technical-assessment-questions",
@@ -17105,11 +17933,141 @@
       "category": "QnA"
     }
   ],
-  "cors": [
+  "shoppingcart": [
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-1-this-in-callbacks",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "accepts": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "products": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "rate": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "solutions-architecture-rate-limiting",
+      "file": "solutions-architecture.md",
+      "section": "Rate Limiting",
+      "documentTitle": "Solutions Architecture",
+      "category": "Architecture"
+    }
+  ],
+  "constructor": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "gettotal": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "price": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "implementation": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "design-philosophy-solid-principles",
+      "file": "philosophy.md",
+      "section": "SOLID Principles",
+      "documentTitle": "Philosophy",
+      "category": "Architecture"
+    },
+    {
+      "id": "design-philosophy-architecture-documents",
+      "file": "philosophy.md",
+      "section": "Architecture Documents",
+      "documentTitle": "Philosophy",
+      "category": "Architecture"
+    }
+  ],
+  "throws": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "error": [
+    {
+      "id": "technical-assessment-3-1-this-in-callbacks",
+      "file": "experience-3.md",
+      "section": "1. `this` in callbacks",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
@@ -17121,194 +18079,78 @@
       "category": "QnA"
     },
     {
-      "id": "technical-assessment-3-key-concepts",
+      "id": "technical-assessment-3-key-typescript-concepts",
       "file": "experience-3.md",
-      "section": "Key concepts",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "e-commerce": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
+      "section": "Key TypeScript concepts",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     },
     {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
-    }
-  ],
-  "needs": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "spring-boot-request-capacity-establish-the-current-target",
+      "id": "spring-boot-request-capacity-load-test-the-current-backend",
       "file": "spring-boot-scale.md",
-      "section": "Establish the Current Target",
+      "section": "Load-Test the Current Backend",
       "documentTitle": "Scalability",
       "category": "Java/Spring Boot"
-    }
-  ],
-  "consume": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
     },
     {
-      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
-      "file": "kafka-vs-rabbitmq.md",
-      "section": "Kafka vs RabbitMQ",
-      "documentTitle": "Kafka vs RabbitMQ",
-      "category": "Architecture"
+      "id": "spring-boot-request-capacity-interview-approach",
+      "file": "spring-boot-scale.md",
+      "section": "Interview Approach",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
     },
     {
-      "id": "kafka-vs-rabbitmq-quick-decision",
-      "file": "kafka-vs-rabbitmq.md",
-      "section": "Quick Decision",
-      "documentTitle": "Kafka vs RabbitMQ",
-      "category": "Architecture"
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
+      "category": "QnA"
     }
   ],
-  "third-party": [
+  "identify": [
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-1-this-in-callbacks",
       "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-3-answer",
-      "file": "experience-3.md",
-      "section": "Answer",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-3-example",
-      "file": "experience-3.md",
-      "section": "Example",
+      "section": "1. `this` in callbacks",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
-  "hosted": [
+  "issue": [
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-1-this-in-callbacks",
       "file": "experience-3.md",
-      "section": "Question",
+      "section": "1. `this` in callbacks",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
-  "origin": [
+  "mathematically": [
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-1-this-in-callbacks",
       "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-3-answer",
-      "file": "experience-3.md",
-      "section": "Answer",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-3-explanation",
-      "file": "experience-3.md",
-      "section": "Explanation",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-3-key-concepts",
-      "file": "experience-3.md",
-      "section": "Key concepts",
+      "section": "1. `this` in callbacks",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
-  "configure": [
+  "answer — use an arrow function": [
     {
-      "id": "technical-assessment-3-question",
+      "id": "technical-assessment-3-answer-use-an-arrow-function",
       "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "permit": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "browser-based": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "cross-origin": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "whitelist": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "origins": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "access-control-allow-origin": [
-    {
-      "id": "technical-assessment-3-question",
-      "file": "experience-3.md",
-      "section": "Question",
+      "section": "Answer — Use an arrow function",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
     }
   ],
   "answer": [
+    {
+      "id": "technical-assessment-3-answer-use-an-arrow-function",
+      "file": "experience-3.md",
+      "section": "Answer — Use an arrow function",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
     {
       "id": "technical-assessment-3-answer",
       "file": "experience-3.md",
@@ -17352,6 +18194,2167 @@
       "category": "QnA"
     }
   ],
+  "arrow": [
+    {
+      "id": "technical-assessment-3-answer-use-an-arrow-function",
+      "file": "experience-3.md",
+      "section": "Answer — Use an arrow function",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "function": [
+    {
+      "id": "technical-assessment-3-answer-use-an-arrow-function",
+      "file": "experience-3.md",
+      "section": "Answer — Use an arrow function",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-6-nodejs-worker-threads",
+      "file": "experience-3.md",
+      "section": "6. Node.js — Worker Threads",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "javascript-closures",
+      "file": "javascript.md",
+      "section": "Closures",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
+    },
+    {
+      "id": "javascript-execution-contexts",
+      "file": "javascript.md",
+      "section": "Execution Contexts",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
+    },
+    {
+      "id": "javascript-debounce",
+      "file": "javascript.md",
+      "section": "Debounce",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
+    },
+    {
+      "id": "javascript-throttle",
+      "file": "javascript.md",
+      "section": "Throttle",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
+    },
+    {
+      "id": "react-higher-order-component-hoc",
+      "file": "react.md",
+      "section": "Higher-Order Component (HOC)",
+      "documentTitle": "React Concepts",
+      "category": "Frontend"
+    },
+    {
+      "id": "technical-assessment-1-assessment-questions",
+      "file": "tech-assessment-1.md",
+      "section": "Assessment Questions",
+      "documentTitle": "technical-assessment-1",
+      "category": "QnA"
+    }
+  ],
+  "alternative — use `.bind(this)`": [
+    {
+      "id": "technical-assessment-3-alternative-use-bind-this",
+      "file": "experience-3.md",
+      "section": "Alternative — Use `.bind(this)`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "alternative": [
+    {
+      "id": "technical-assessment-3-alternative-use-bind-this",
+      "file": "experience-3.md",
+      "section": "Alternative — Use `.bind(this)`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "bind": [
+    {
+      "id": "technical-assessment-3-alternative-use-bind-this",
+      "file": "experience-3.md",
+      "section": "Alternative — Use `.bind(this)`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "2. typescript — api response handling": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "typescript": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "tools-eslint",
+      "file": "tools.md",
+      "section": "ESLint",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    },
+    {
+      "id": "tools-zod-valibot",
+      "file": "tools.md",
+      "section": "Zod / Valibot",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    },
+    {
+      "id": "tools-useful-cli-commands",
+      "file": "tools.md",
+      "section": "Useful CLI Commands",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    }
+  ],
+  "consumes": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "solutions-architecture-rate-limiting",
+      "file": "solutions-architecture.md",
+      "section": "Rate Limiting",
+      "documentTitle": "Solutions Architecture",
+      "category": "Architecture"
+    }
+  ],
+  "rest": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "json": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "responses": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "react-frontend-api-caching",
+      "file": "react.md",
+      "section": "Frontend API Caching",
+      "documentTitle": "React Concepts",
+      "category": "Frontend"
+    }
+  ],
+  "help": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "developers": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "handle": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "solutions-architecture-vertical-scaling",
+      "file": "solutions-architecture.md",
+      "section": "Vertical Scaling",
+      "documentTitle": "Solutions Architecture",
+      "category": "Architecture"
+    },
+    {
+      "id": "spring-boot-request-capacity-establish-the-current-target",
+      "file": "spring-boot-scale.md",
+      "section": "Establish the Current Target",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "reliably": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "convert": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-6-nodejs-worker-threads",
+      "file": "experience-3.md",
+      "section": "6. Node.js — Worker Threads",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "spring-boot-request-capacity-interview-approach",
+      "file": "spring-boot-scale.md",
+      "section": "Interview Approach",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "runtime": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "tools-zod-valibot",
+      "file": "tools.md",
+      "section": "Zod / Valibot",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    },
+    {
+      "id": "tools-redux-toolkit",
+      "file": "tools.md",
+      "section": "Redux Toolkit",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "design-philosophy-solid-principles",
+      "file": "philosophy.md",
+      "section": "SOLID Principles",
+      "documentTitle": "Philosophy",
+      "category": "Architecture"
+    },
+    {
+      "id": "design-philosophy-architecture-documents",
+      "file": "philosophy.md",
+      "section": "Architecture Documents",
+      "documentTitle": "Philosophy",
+      "category": "Architecture"
+    },
+    {
+      "id": "typescript-features",
+      "file": "typescript.md",
+      "section": "Features",
+      "documentTitle": "TypeScript",
+      "category": "Angular/Typescript"
+    }
+  ],
+  "compile-time": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "type": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "jvm-flow-var-local-type-inference",
+      "file": "java-core.md",
+      "section": "var — Local Type Inference",
+      "documentTitle": "JVM Internals",
+      "category": "Java/Spring Boot"
+    },
+    {
+      "id": "design-philosophy-solid-principles",
+      "file": "philosophy.md",
+      "section": "SOLID Principles",
+      "documentTitle": "Philosophy",
+      "category": "Architecture"
+    },
+    {
+      "id": "technical-assessment-1-assessment-questions",
+      "file": "tech-assessment-1.md",
+      "section": "Assessment Questions",
+      "documentTitle": "technical-assessment-1",
+      "category": "QnA"
+    },
+    {
+      "id": "typescript-union-type",
+      "file": "typescript.md",
+      "section": "Union Type",
+      "documentTitle": "TypeScript",
+      "category": "Angular/Typescript"
+    },
+    {
+      "id": "typescript-intersection-type",
+      "file": "typescript.md",
+      "section": "Intersection Type",
+      "documentTitle": "TypeScript",
+      "category": "Angular/Typescript"
+    }
+  ],
+  "checking": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "safer": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "react-template-patterns-8-fallback",
+      "file": "react-template-patterns.md",
+      "section": "8. Fallback `??` / `||`",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    }
+  ],
+  "properties": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "react-template-patterns-10-conditional-props",
+      "file": "react-template-patterns.md",
+      "section": "10. Conditional Props",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    }
+  ],
+  "validate": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "actual": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "eliminate": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "consuming": [
+    {
+      "id": "technical-assessment-3-2-typescript-api-response-handling",
+      "file": "experience-3.md",
+      "section": "2. TypeScript — API response handling",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
+      "category": "QnA"
+    }
+  ],
+  "improve": [
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "safety": [
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "java-hashmap-vs-concurrenthashmap",
+      "file": "java.md",
+      "section": "HashMap vs ConcurrentHashMap",
+      "documentTitle": "Java",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "compile": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "improves": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "solutions-architecture-horizontal-scaling",
+      "file": "solutions-architecture.md",
+      "section": "Horizontal Scaling",
+      "documentTitle": "Solutions Architecture",
+      "category": "Architecture"
+    }
+  ],
+  "autocomplete": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "erased": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "compilation": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "3. typescript — exhaustiveness checking with `never`": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "exhaustiveness checking": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "exhaustiveness": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "consider": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "following": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-example",
+      "file": "experience-3.md",
+      "section": "Example",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-7-javascript-object-references",
+      "file": "experience-3.md",
+      "section": "7. JavaScript — Object references",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "spring-boot-request-capacity-load-test-the-current-backend",
+      "file": "spring-boot-scale.md",
+      "section": "Load-Test the Current Backend",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "block": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "java-final-vs-finally",
+      "file": "java.md",
+      "section": "`final` vs `finally`",
+      "documentTitle": "Java",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "invalid": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "status": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "solutions-architecture-server-sent-events-sse",
+      "file": "solutions-architecture.md",
+      "section": "Server-Sent Events (SSE)",
+      "documentTitle": "Solutions Architecture",
+      "category": "Architecture"
+    }
+  ],
+  "handled": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "tools-zod-valibot",
+      "file": "tools.md",
+      "section": "Zod / Valibot",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    }
+  ],
+  "unrecognised": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "undefined": [
+    {
+      "id": "technical-assessment-3-3-typescript-exhaustiveness-checking-with-never",
+      "file": "experience-3.md",
+      "section": "3. TypeScript — Exhaustiveness checking with `never`",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "react-template-patterns-9-optional-chaining",
+      "file": "react-template-patterns.md",
+      "section": "9. Optional Chaining `?.`",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    }
+  ],
+  "case": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-example",
+      "file": "experience-3.md",
+      "section": "Example",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
+      "file": "kafka-vs-rabbitmq.md",
+      "section": "Kafka vs RabbitMQ",
+      "documentTitle": "Kafka vs RabbitMQ",
+      "category": "Architecture"
+    }
+  ],
+  "narrows": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "union": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "typescript-discriminated-union",
+      "file": "typescript.md",
+      "section": "Discriminated Union",
+      "documentTitle": "TypeScript",
+      "category": "Angular/Typescript"
+    },
+    {
+      "id": "typescript-union-type",
+      "file": "typescript.md",
+      "section": "Union Type",
+      "documentTitle": "TypeScript",
+      "category": "Angular/Typescript"
+    }
+  ],
+  "remaining": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "introduced": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "spring-boot-request-capacity-estimate-database-connections",
+      "file": "spring-boot-scale.md",
+      "section": "Estimate Database Connections",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "switch": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "react-template-patterns-pattern-overview",
+      "file": "react-template-patterns.md",
+      "section": "Pattern Overview",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    },
+    {
+      "id": "react-template-patterns-6-switch",
+      "file": "react-template-patterns.md",
+      "section": "6. `switch`",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    }
+  ],
+  "updated": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "jvm-flow-structural-vs-non-structural-modification",
+      "file": "java-core.md",
+      "section": "Structural vs Non-Structural Modification",
+      "documentTitle": "JVM Internals",
+      "category": "Java/Spring Boot"
+    },
+    {
+      "id": "technical-assessment-1-assessment-questions",
+      "file": "tech-assessment-1.md",
+      "section": "Assessment Questions",
+      "documentTitle": "technical-assessment-1",
+      "category": "QnA"
+    }
+  ],
+  "assigning": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "produces": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
+      "category": "QnA"
+    }
+  ],
+  "adding": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "solutions-architecture-horizontal-scaling",
+      "file": "solutions-architecture.md",
+      "section": "Horizontal Scaling",
+      "documentTitle": "Solutions Architecture",
+      "category": "Architecture"
+    }
+  ],
+  "key typescript concepts": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-concepts",
+      "file": "experience-3.md",
+      "section": "Key concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "concept": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "const": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "javascript-variable-scope-var-let-and-const",
+      "file": "javascript.md",
+      "section": "Variable Scope: var, let and const",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
+    }
+  ],
+  "preserves": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "makes": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "readonly": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "typeof": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "extracts": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "static": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
+      "category": "QnA"
+    }
+  ],
+  "variable": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "jvm-flow-var-local-type-inference",
+      "file": "java-core.md",
+      "section": "var — Local Type Inference",
+      "documentTitle": "JVM Internals",
+      "category": "Java/Spring Boot"
+    },
+    {
+      "id": "javascript-variable-scope-var-let-and-const",
+      "file": "javascript.md",
+      "section": "Variable Scope: var, let and const",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
+    },
+    {
+      "id": "tools-zod-valibot",
+      "file": "tools.md",
+      "section": "Zod / Valibot",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    }
+  ],
+  "keyof": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "keys": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "java-hashmap-vs-concurrenthashmap",
+      "file": "java.md",
+      "section": "HashMap vs ConcurrentHashMap",
+      "documentTitle": "Java",
+      "category": "Java/Spring Boot"
+    },
+    {
+      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
+      "file": "kafka-vs-rabbitmq.md",
+      "section": "Kafka vs RabbitMQ",
+      "documentTitle": "Kafka vs RabbitMQ",
+      "category": "Architecture"
+    }
+  ],
+  "indexed": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "narrowing": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "refines": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "based": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "react-template-patterns-pattern-overview",
+      "file": "react-template-patterns.md",
+      "section": "Pattern Overview",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    },
+    {
+      "id": "react-template-patterns-11-conditional-classes",
+      "file": "react-template-patterns.md",
+      "section": "11. Conditional Classes",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    },
+    {
+      "id": "react-rendering-lists-with-map",
+      "file": "react.md",
+      "section": "Rendering Lists with map",
+      "documentTitle": "React Concepts",
+      "category": "Frontend"
+    },
+    {
+      "id": "solutions-architecture-horizontal-scaling",
+      "file": "solutions-architecture.md",
+      "section": "Horizontal Scaling",
+      "documentTitle": "Solutions Architecture",
+      "category": "Architecture"
+    }
+  ],
+  "equivalent": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "note": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "fail": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "safely": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "jvm-flow-structural-vs-non-structural-modification",
+      "file": "java-core.md",
+      "section": "Structural vs Non-Structural Modification",
+      "documentTitle": "JVM Internals",
+      "category": "Java/Spring Boot"
+    },
+    {
+      "id": "design-philosophy-solid-principles",
+      "file": "philosophy.md",
+      "section": "SOLID Principles",
+      "documentTitle": "Philosophy",
+      "category": "Architecture"
+    },
+    {
+      "id": "react-template-patterns-pattern-overview",
+      "file": "react-template-patterns.md",
+      "section": "Pattern Overview",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    },
+    {
+      "id": "react-template-patterns-9-optional-chaining",
+      "file": "react-template-patterns.md",
+      "section": "9. Optional Chaining `?.`",
+      "documentTitle": "react template patterns",
+      "category": "Frontend"
+    }
+  ],
+  "unexpected": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "throw": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "jvm-flow-structural-vs-non-structural-modification",
+      "file": "java-core.md",
+      "section": "Structural vs Non-Structural Modification",
+      "documentTitle": "JVM Internals",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "returning": [
+    {
+      "id": "technical-assessment-3-key-typescript-concepts",
+      "file": "experience-3.md",
+      "section": "Key TypeScript concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "4. bigcommerce — tax recalculation": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "bigcommerce": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "recalculation": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "taxes": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "recalculated": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "checkout": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "product": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "sql-join-child-table-orders",
+      "file": "sql-join.md",
+      "section": "Child Table: `orders`",
+      "documentTitle": "SQL Inner Join",
+      "category": "Backend"
+    },
+    {
+      "id": "sql-join-result",
+      "file": "sql-join.md",
+      "section": "Result",
+      "documentTitle": "SQL Inner Join",
+      "category": "Backend"
+    },
+    {
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
+      "category": "QnA"
+    }
+  ],
+  "shopping": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "cart": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "billing": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
+      "file": "kafka-vs-rabbitmq.md",
+      "section": "Kafka vs RabbitMQ",
+      "documentTitle": "Kafka vs RabbitMQ",
+      "category": "Architecture"
+    }
+  ],
+  "address": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "shipping": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "contents": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "tax-relevant": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "information": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "been": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "manually": [
+    {
+      "id": "technical-assessment-3-4-bigcommerce-tax-recalculation",
+      "file": "experience-3.md",
+      "section": "4. BigCommerce — Tax recalculation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "recalculate": [
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "relevant": [
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "javascript-debounce",
+      "file": "javascript.md",
+      "section": "Debounce",
+      "documentTitle": "JavaScript Concepts",
+      "category": "Frontend"
+    }
+  ],
+  "quantity": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "discounts": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "delivery": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "charges": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "applicable": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "depend": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "design-philosophy-solid-principles",
+      "file": "philosophy.md",
+      "section": "SOLID Principles",
+      "documentTitle": "Philosophy",
+      "category": "Architecture"
+    }
+  ],
+  "configuration": [
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "spring-boot-request-capacity-spring-boot-configuration",
+      "file": "spring-boot-scale.md",
+      "section": "Spring Boot Configuration",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
+    },
+    {
+      "id": "tools-vite-proxy-configuration",
+      "file": "tools.md",
+      "section": "Vite Proxy Configuration",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    }
+  ],
+  "references": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-7-javascript-object-references",
+      "file": "experience-3.md",
+      "section": "7. JavaScript — Object references",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "calculating": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "totals": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "https": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-example",
+      "file": "experience-3.md",
+      "section": "Example",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "docs": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "developer": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-6-nodejs-worker-threads",
+      "file": "experience-3.md",
+      "section": "6. Node.js — Worker Threads",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
+      "category": "QnA"
+    }
+  ],
+  "learn": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "courses": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "checkout-orders-rest-api": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "transactions-api": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "calculating-totals": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "basic": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "tools-autocannon",
+      "file": "tools.md",
+      "section": "Autocannon",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    }
+  ],
+  "support": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
+      "file": "kafka-vs-rabbitmq.md",
+      "section": "Kafka vs RabbitMQ",
+      "documentTitle": "Kafka vs RabbitMQ",
+      "category": "Architecture"
+    },
+    {
+      "id": "spring-boot-request-capacity-interview-approach",
+      "file": "spring-boot-scale.md",
+      "section": "Interview Approach",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
+    },
+    {
+      "id": "tools-zod-valibot",
+      "file": "tools.md",
+      "section": "Zod / Valibot",
+      "documentTitle": "Tools",
+      "category": "QnA"
+    }
+  ],
+  "article": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "manual-tax-setup": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "language": [
+    {
+      "id": "technical-assessment-3-references",
+      "file": "experience-3.md",
+      "section": "References",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "5. cors — third-party api integration": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "cors": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-concepts",
+      "file": "experience-3.md",
+      "section": "Key concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "third-party": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-example",
+      "file": "experience-3.md",
+      "section": "Example",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "integration": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "e-commerce": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
+      "category": "QnA"
+    }
+  ],
+  "needs": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "spring-boot-request-capacity-establish-the-current-target",
+      "file": "spring-boot-scale.md",
+      "section": "Establish the Current Target",
+      "documentTitle": "Scalability",
+      "category": "Java/Spring Boot"
+    }
+  ],
+  "consume": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
+      "file": "kafka-vs-rabbitmq.md",
+      "section": "Kafka vs RabbitMQ",
+      "documentTitle": "Kafka vs RabbitMQ",
+      "category": "Architecture"
+    },
+    {
+      "id": "kafka-vs-rabbitmq-quick-decision",
+      "file": "kafka-vs-rabbitmq.md",
+      "section": "Quick Decision",
+      "documentTitle": "Kafka vs RabbitMQ",
+      "category": "Architecture"
+    }
+  ],
+  "hosted": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "origin": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-answer",
+      "file": "experience-3.md",
+      "section": "Answer",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-explanation",
+      "file": "experience-3.md",
+      "section": "Explanation",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-3-key-concepts",
+      "file": "experience-3.md",
+      "section": "Key concepts",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "configure": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "permit": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "browser-based": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "cross-origin": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "whitelist": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "origins": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
+  "access-control-allow-origin": [
+    {
+      "id": "technical-assessment-3-5-cors-third-party-api-integration",
+      "file": "experience-3.md",
+      "section": "5. CORS — Third-party API integration",
+      "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    }
+  ],
   "allow": [
     {
       "id": "technical-assessment-3-answer",
@@ -17391,15 +20394,6 @@
       "category": "QnA"
     }
   ],
-  "https": [
-    {
-      "id": "technical-assessment-3-example",
-      "file": "experience-3.md",
-      "section": "Example",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
   "shop": [
     {
       "id": "technical-assessment-3-example",
@@ -17416,29 +20410,6 @@
       "section": "Example",
       "documentTitle": "technical-assessment-3",
       "category": "QnA"
-    }
-  ],
-  "following": [
-    {
-      "id": "technical-assessment-3-example",
-      "file": "experience-3.md",
-      "section": "Example",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-3-7-javascript-object-references",
-      "file": "experience-3.md",
-      "section": "7. JavaScript — Object references",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "spring-boot-request-capacity-load-test-the-current-backend",
-      "file": "spring-boot-scale.md",
-      "section": "Load-Test the Current Backend",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
     }
   ],
   "appropriate": [
@@ -17658,12 +20629,26 @@
       "category": "QnA"
     }
   ],
-  "concepts": [
+  "question": [
     {
       "id": "technical-assessment-3-key-concepts",
       "file": "experience-3.md",
       "section": "Key concepts",
       "documentTitle": "technical-assessment-3",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-1-assessment-questions",
+      "file": "tech-assessment-1.md",
+      "section": "Assessment Questions",
+      "documentTitle": "technical-assessment-1",
+      "category": "QnA"
+    },
+    {
+      "id": "technical-assessment-2-technical-assessment-questions",
+      "file": "tech-assessment-2.md",
+      "section": "Technical Assessment Questions",
+      "documentTitle": "Technical Assessment 2",
       "category": "QnA"
     }
   ],
@@ -17853,22 +20838,6 @@
       "category": "QnA"
     }
   ],
-  "developer": [
-    {
-      "id": "technical-assessment-3-6-nodejs-worker-threads",
-      "file": "experience-3.md",
-      "section": "6. Node.js — Worker Threads",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
-    }
-  ],
   "your": [
     {
       "id": "technical-assessment-3-6-nodejs-worker-threads",
@@ -17937,73 +20906,6 @@
       "file": "experience-3.md",
       "section": "6. Node.js — Worker Threads",
       "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "convert": [
-    {
-      "id": "technical-assessment-3-6-nodejs-worker-threads",
-      "file": "experience-3.md",
-      "section": "6. Node.js — Worker Threads",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "spring-boot-request-capacity-interview-approach",
-      "file": "spring-boot-scale.md",
-      "section": "Interview Approach",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
-    }
-  ],
-  "function": [
-    {
-      "id": "technical-assessment-3-6-nodejs-worker-threads",
-      "file": "experience-3.md",
-      "section": "6. Node.js — Worker Threads",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "javascript-closures",
-      "file": "javascript.md",
-      "section": "Closures",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "javascript-execution-contexts",
-      "file": "javascript.md",
-      "section": "Execution Contexts",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "javascript-debounce",
-      "file": "javascript.md",
-      "section": "Debounce",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "javascript-throttle",
-      "file": "javascript.md",
-      "section": "Throttle",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "react-higher-order-component-hoc",
-      "file": "react.md",
-      "section": "Higher-Order Component (HOC)",
-      "documentTitle": "React Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "technical-assessment-1-assessment-questions",
-      "file": "tech-assessment-1.md",
-      "section": "Assessment Questions",
-      "documentTitle": "technical-assessment-1",
       "category": "QnA"
     }
   ],
@@ -18329,22 +21231,6 @@
       "category": "QnA"
     }
   ],
-  "case": [
-    {
-      "id": "technical-assessment-3-example",
-      "file": "experience-3.md",
-      "section": "Example",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
-      "file": "kafka-vs-rabbitmq.md",
-      "section": "Kafka vs RabbitMQ",
-      "documentTitle": "Kafka vs RabbitMQ",
-      "category": "Architecture"
-    }
-  ],
   "asynchronous": [
     {
       "id": "technical-assessment-3-example",
@@ -18533,67 +21419,12 @@
       "category": "QnA"
     }
   ],
-  "references": [
-    {
-      "id": "technical-assessment-3-7-javascript-object-references",
-      "file": "experience-3.md",
-      "section": "7. JavaScript — Object references",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "technical-assessment-3-explanation",
-      "file": "experience-3.md",
-      "section": "Explanation",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
   "executing": [
     {
       "id": "technical-assessment-3-7-javascript-object-references",
       "file": "experience-3.md",
       "section": "7. JavaScript — Object references",
       "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "assigning": [
-    {
-      "id": "technical-assessment-3-explanation",
-      "file": "experience-3.md",
-      "section": "Explanation",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    }
-  ],
-  "variable": [
-    {
-      "id": "technical-assessment-3-explanation",
-      "file": "experience-3.md",
-      "section": "Explanation",
-      "documentTitle": "technical-assessment-3",
-      "category": "QnA"
-    },
-    {
-      "id": "jvm-flow-var-local-type-inference",
-      "file": "java-core.md",
-      "section": "var — Local Type Inference",
-      "documentTitle": "JVM Internals",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "javascript-variable-scope-var-let-and-const",
-      "file": "javascript.md",
-      "section": "Variable Scope: var, let and const",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "tools-zod-valibot",
-      "file": "tools.md",
-      "section": "Zod / Valibot",
-      "documentTitle": "Tools",
       "category": "QnA"
     }
   ],
@@ -19066,43 +21897,6 @@
       "category": "Java/Spring Boot"
     }
   ],
-  "type": [
-    {
-      "id": "jvm-flow-var-local-type-inference",
-      "file": "java-core.md",
-      "section": "var — Local Type Inference",
-      "documentTitle": "JVM Internals",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "design-philosophy-solid-principles",
-      "file": "philosophy.md",
-      "section": "SOLID Principles",
-      "documentTitle": "Philosophy",
-      "category": "Architecture"
-    },
-    {
-      "id": "technical-assessment-1-assessment-questions",
-      "file": "tech-assessment-1.md",
-      "section": "Assessment Questions",
-      "documentTitle": "technical-assessment-1",
-      "category": "QnA"
-    },
-    {
-      "id": "typescript-union-type",
-      "file": "typescript.md",
-      "section": "Union Type",
-      "documentTitle": "TypeScript",
-      "category": "Angular/Typescript"
-    },
-    {
-      "id": "typescript-intersection-type",
-      "file": "typescript.md",
-      "section": "Intersection Type",
-      "documentTitle": "TypeScript",
-      "category": "Angular/Typescript"
-    }
-  ],
   "inference": [
     {
       "id": "jvm-flow-var-local-type-inference",
@@ -19533,15 +22327,6 @@
       "category": "Java/Spring Boot"
     }
   ],
-  "throw": [
-    {
-      "id": "jvm-flow-structural-vs-non-structural-modification",
-      "file": "java-core.md",
-      "section": "Structural vs Non-Structural Modification",
-      "documentTitle": "JVM Internals",
-      "category": "Java/Spring Boot"
-    }
-  ],
   "concurrentmodificationexception": [
     {
       "id": "jvm-flow-structural-vs-non-structural-modification",
@@ -19567,52 +22352,6 @@
       "section": "Structural vs Non-Structural Modification",
       "documentTitle": "JVM Internals",
       "category": "Java/Spring Boot"
-    }
-  ],
-  "safely": [
-    {
-      "id": "jvm-flow-structural-vs-non-structural-modification",
-      "file": "java-core.md",
-      "section": "Structural vs Non-Structural Modification",
-      "documentTitle": "JVM Internals",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "design-philosophy-solid-principles",
-      "file": "philosophy.md",
-      "section": "SOLID Principles",
-      "documentTitle": "Philosophy",
-      "category": "Architecture"
-    },
-    {
-      "id": "react-template-patterns-pattern-overview",
-      "file": "react-template-patterns.md",
-      "section": "Pattern Overview",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    },
-    {
-      "id": "react-template-patterns-9-optional-chaining",
-      "file": "react-template-patterns.md",
-      "section": "9. Optional Chaining `?.`",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    }
-  ],
-  "updated": [
-    {
-      "id": "jvm-flow-structural-vs-non-structural-modification",
-      "file": "java-core.md",
-      "section": "Structural vs Non-Structural Modification",
-      "documentTitle": "JVM Internals",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "technical-assessment-1-assessment-questions",
-      "file": "tech-assessment-1.md",
-      "section": "Assessment Questions",
-      "documentTitle": "technical-assessment-1",
-      "category": "QnA"
     }
   ],
   "jvm execution flow": [
@@ -19741,15 +22480,6 @@
     }
   ],
   "extend": [
-    {
-      "id": "java-final-vs-finally",
-      "file": "java.md",
-      "section": "`final` vs `finally`",
-      "documentTitle": "Java",
-      "category": "Java/Spring Boot"
-    }
-  ],
-  "block": [
     {
       "id": "java-final-vs-finally",
       "file": "java.md",
@@ -19936,31 +22666,6 @@
       "section": "HashMap vs ConcurrentHashMap",
       "documentTitle": "Java",
       "category": "Java/Spring Boot"
-    }
-  ],
-  "safety": [
-    {
-      "id": "java-hashmap-vs-concurrenthashmap",
-      "file": "java.md",
-      "section": "HashMap vs ConcurrentHashMap",
-      "documentTitle": "Java",
-      "category": "Java/Spring Boot"
-    }
-  ],
-  "keys": [
-    {
-      "id": "java-hashmap-vs-concurrenthashmap",
-      "file": "java.md",
-      "section": "HashMap vs ConcurrentHashMap",
-      "documentTitle": "Java",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
-      "file": "kafka-vs-rabbitmq.md",
-      "section": "Kafka vs RabbitMQ",
-      "documentTitle": "Kafka vs RabbitMQ",
-      "category": "Architecture"
     }
   ],
   "circuit breaker pattern": [
@@ -20802,29 +23507,6 @@
       "category": "Frontend"
     }
   ],
-  "callbacks": [
-    {
-      "id": "javascript-closures",
-      "file": "javascript.md",
-      "section": "Closures",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "javascript-event-loop",
-      "file": "javascript.md",
-      "section": "Event Loop",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
-    }
-  ],
   "preserving": [
     {
       "id": "javascript-closures",
@@ -20990,15 +23672,6 @@
     }
   ],
   "variable scope: var, let and const": [
-    {
-      "id": "javascript-variable-scope-var-let-and-const",
-      "file": "javascript.md",
-      "section": "Variable Scope: var, let and const",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
-    }
-  ],
-  "const": [
     {
       "id": "javascript-variable-scope-var-let-and-const",
       "file": "javascript.md",
@@ -21255,15 +23928,6 @@
       "section": "Horizontal Scaling",
       "documentTitle": "Solutions Architecture",
       "category": "Architecture"
-    }
-  ],
-  "inputs": [
-    {
-      "id": "javascript-debounce",
-      "file": "javascript.md",
-      "section": "Debounce",
-      "documentTitle": "JavaScript Concepts",
-      "category": "Frontend"
     }
   ],
   "limits": [
@@ -22064,29 +24728,6 @@
       "category": "Architecture"
     }
   ],
-  "support": [
-    {
-      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
-      "file": "kafka-vs-rabbitmq.md",
-      "section": "Kafka vs RabbitMQ",
-      "documentTitle": "Kafka vs RabbitMQ",
-      "category": "Architecture"
-    },
-    {
-      "id": "spring-boot-request-capacity-interview-approach",
-      "file": "spring-boot-scale.md",
-      "section": "Interview Approach",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "tools-zod-valibot",
-      "file": "tools.md",
-      "section": "Zod / Valibot",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    }
-  ],
   "userregistered": [
     {
       "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
@@ -22097,15 +24738,6 @@
     }
   ],
   "analytics": [
-    {
-      "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
-      "file": "kafka-vs-rabbitmq.md",
-      "section": "Kafka vs RabbitMQ",
-      "documentTitle": "Kafka vs RabbitMQ",
-      "category": "Architecture"
-    }
-  ],
-  "billing": [
     {
       "id": "kafka-vs-rabbitmq-kafka-vs-rabbitmq",
       "file": "kafka-vs-rabbitmq.md",
@@ -22780,22 +25412,6 @@
       "category": "Architecture"
     }
   ],
-  "implementation": [
-    {
-      "id": "design-philosophy-solid-principles",
-      "file": "philosophy.md",
-      "section": "SOLID Principles",
-      "documentTitle": "Philosophy",
-      "category": "Architecture"
-    },
-    {
-      "id": "design-philosophy-architecture-documents",
-      "file": "philosophy.md",
-      "section": "Architecture Documents",
-      "documentTitle": "Philosophy",
-      "category": "Architecture"
-    }
-  ],
   "wherever": [
     {
       "id": "design-philosophy-solid-principles",
@@ -22837,29 +25453,6 @@
       "section": "SOLID Principles",
       "documentTitle": "Philosophy",
       "category": "Architecture"
-    }
-  ],
-  "interfaces": [
-    {
-      "id": "design-philosophy-solid-principles",
-      "file": "philosophy.md",
-      "section": "SOLID Principles",
-      "documentTitle": "Philosophy",
-      "category": "Architecture"
-    },
-    {
-      "id": "design-philosophy-architecture-documents",
-      "file": "philosophy.md",
-      "section": "Architecture Documents",
-      "documentTitle": "Philosophy",
-      "category": "Architecture"
-    },
-    {
-      "id": "typescript-features",
-      "file": "typescript.md",
-      "section": "Features",
-      "documentTitle": "TypeScript",
-      "category": "Angular/Typescript"
     }
   ],
   "unused": [
@@ -22922,15 +25515,6 @@
     }
   ],
   "inversion": [
-    {
-      "id": "design-philosophy-solid-principles",
-      "file": "philosophy.md",
-      "section": "SOLID Principles",
-      "documentTitle": "Philosophy",
-      "category": "Architecture"
-    }
-  ],
-  "depend": [
     {
       "id": "design-philosophy-solid-principles",
       "file": "philosophy.md",
@@ -23516,52 +26100,6 @@
       "category": "QnA"
     }
   ],
-  "switch": [
-    {
-      "id": "react-template-patterns-pattern-overview",
-      "file": "react-template-patterns.md",
-      "section": "Pattern Overview",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    },
-    {
-      "id": "react-template-patterns-6-switch",
-      "file": "react-template-patterns.md",
-      "section": "6. `switch`",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    }
-  ],
-  "based": [
-    {
-      "id": "react-template-patterns-pattern-overview",
-      "file": "react-template-patterns.md",
-      "section": "Pattern Overview",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    },
-    {
-      "id": "react-template-patterns-11-conditional-classes",
-      "file": "react-template-patterns.md",
-      "section": "11. Conditional Classes",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    },
-    {
-      "id": "react-rendering-lists-with-map",
-      "file": "react.md",
-      "section": "Rendering Lists with map",
-      "documentTitle": "React Concepts",
-      "category": "Frontend"
-    },
-    {
-      "id": "solutions-architecture-horizontal-scaling",
-      "file": "solutions-architecture.md",
-      "section": "Horizontal Scaling",
-      "documentTitle": "Solutions Architecture",
-      "category": "Architecture"
-    }
-  ],
   "early": [
     {
       "id": "react-template-patterns-pattern-overview",
@@ -23858,15 +26396,6 @@
       "category": "Frontend"
     }
   ],
-  "safer": [
-    {
-      "id": "react-template-patterns-8-fallback",
-      "file": "react-template-patterns.md",
-      "section": "8. Fallback `??` / `||`",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    }
-  ],
   "9. optional chaining `?.`": [
     {
       "id": "react-template-patterns-9-optional-chaining",
@@ -23910,15 +26439,6 @@
       "category": "Frontend"
     }
   ],
-  "undefined": [
-    {
-      "id": "react-template-patterns-9-optional-chaining",
-      "file": "react-template-patterns.md",
-      "section": "9. Optional Chaining `?.`",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
-    }
-  ],
   "10. conditional props": [
     {
       "id": "react-template-patterns-10-conditional-props",
@@ -23949,15 +26469,6 @@
       "section": "WCAG 2.1 and Lighthouse",
       "documentTitle": "Tools",
       "category": "QnA"
-    }
-  ],
-  "properties": [
-    {
-      "id": "react-template-patterns-10-conditional-props",
-      "file": "react-template-patterns.md",
-      "section": "10. Conditional Props",
-      "documentTitle": "react template patterns",
-      "category": "Frontend"
     }
   ],
   "11. conditional classes": [
@@ -24488,15 +26999,6 @@
       "category": "QnA"
     }
   ],
-  "responses": [
-    {
-      "id": "react-frontend-api-caching",
-      "file": "react.md",
-      "section": "Frontend API Caching",
-      "documentTitle": "React Concepts",
-      "category": "Frontend"
-    }
-  ],
   "deduplicate": [
     {
       "id": "react-frontend-api-caching",
@@ -24958,22 +27460,6 @@
       "category": "Java/Spring Boot"
     }
   ],
-  "handle": [
-    {
-      "id": "solutions-architecture-vertical-scaling",
-      "file": "solutions-architecture.md",
-      "section": "Vertical Scaling",
-      "documentTitle": "Solutions Architecture",
-      "category": "Architecture"
-    },
-    {
-      "id": "spring-boot-request-capacity-establish-the-current-target",
-      "file": "spring-boot-scale.md",
-      "section": "Establish the Current Target",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
-    }
-  ],
   "overwhelming": [
     {
       "id": "solutions-architecture-vertical-scaling",
@@ -25020,15 +27506,6 @@
     }
   ],
   "horizontal": [
-    {
-      "id": "solutions-architecture-horizontal-scaling",
-      "file": "solutions-architecture.md",
-      "section": "Horizontal Scaling",
-      "documentTitle": "Solutions Architecture",
-      "category": "Architecture"
-    }
-  ],
-  "adding": [
     {
       "id": "solutions-architecture-horizontal-scaling",
       "file": "solutions-architecture.md",
@@ -25231,15 +27708,6 @@
     }
   ],
   "assigned": [
-    {
-      "id": "solutions-architecture-horizontal-scaling",
-      "file": "solutions-architecture.md",
-      "section": "Horizontal Scaling",
-      "documentTitle": "Solutions Architecture",
-      "category": "Architecture"
-    }
-  ],
-  "improves": [
     {
       "id": "solutions-architecture-horizontal-scaling",
       "file": "solutions-architecture.md",
@@ -25624,15 +28092,6 @@
       "category": "Architecture"
     }
   ],
-  "status": [
-    {
-      "id": "solutions-architecture-server-sent-events-sse",
-      "file": "solutions-architecture.md",
-      "section": "Server-Sent Events (SSE)",
-      "documentTitle": "Solutions Architecture",
-      "category": "Architecture"
-    }
-  ],
   "eventsource": [
     {
       "id": "solutions-architecture-server-sent-events-sse",
@@ -25809,15 +28268,6 @@
       "category": "Architecture"
     }
   ],
-  "rate": [
-    {
-      "id": "solutions-architecture-rate-limiting",
-      "file": "solutions-architecture.md",
-      "section": "Rate Limiting",
-      "documentTitle": "Solutions Architecture",
-      "category": "Architecture"
-    }
-  ],
   "limiting": [
     {
       "id": "solutions-architecture-rate-limiting",
@@ -25873,15 +28323,6 @@
     }
   ],
   "configured": [
-    {
-      "id": "solutions-architecture-rate-limiting",
-      "file": "solutions-architecture.md",
-      "section": "Rate Limiting",
-      "documentTitle": "Solutions Architecture",
-      "category": "Architecture"
-    }
-  ],
-  "consumes": [
     {
       "id": "solutions-architecture-rate-limiting",
       "file": "solutions-architecture.md",
@@ -26331,15 +28772,6 @@
       "category": "Java/Spring Boot"
     }
   ],
-  "introduced": [
-    {
-      "id": "spring-boot-request-capacity-estimate-database-connections",
-      "file": "spring-boot-scale.md",
-      "section": "Estimate Database Connections",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
-    }
-  ],
   "monitoring": [
     {
       "id": "spring-boot-request-capacity-estimate-database-connections",
@@ -26518,29 +28950,6 @@
       "section": "Load-Test the Current Backend",
       "documentTitle": "Scalability",
       "category": "Java/Spring Boot"
-    }
-  ],
-  "error": [
-    {
-      "id": "spring-boot-request-capacity-load-test-the-current-backend",
-      "file": "spring-boot-scale.md",
-      "section": "Load-Test the Current Backend",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "spring-boot-request-capacity-interview-approach",
-      "file": "spring-boot-scale.md",
-      "section": "Interview Approach",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
     }
   ],
   "timeout": [
@@ -26946,22 +29355,6 @@
       "category": "Java/Spring Boot"
     }
   ],
-  "configuration": [
-    {
-      "id": "spring-boot-request-capacity-spring-boot-configuration",
-      "file": "spring-boot-scale.md",
-      "section": "Spring Boot Configuration",
-      "documentTitle": "Scalability",
-      "category": "Java/Spring Boot"
-    },
-    {
-      "id": "tools-vite-proxy-configuration",
-      "file": "tools.md",
-      "section": "Vite Proxy Configuration",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    }
-  ],
   "interview approach": [
     {
       "id": "spring-boot-request-capacity-interview-approach",
@@ -27099,29 +29492,6 @@
       "id": "sql-join-child-table-orders",
       "file": "sql-join.md",
       "section": "Child Table: `orders`",
-      "documentTitle": "SQL Inner Join",
-      "category": "Backend"
-    },
-    {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
-    }
-  ],
-  "product": [
-    {
-      "id": "sql-join-child-table-orders",
-      "file": "sql-join.md",
-      "section": "Child Table: `orders`",
-      "documentTitle": "SQL Inner Join",
-      "category": "Backend"
-    },
-    {
-      "id": "sql-join-result",
-      "file": "sql-join.md",
-      "section": "Result",
       "documentTitle": "SQL Inner Join",
       "category": "Backend"
     },
@@ -27592,15 +29962,6 @@
       "category": "QnA"
     }
   ],
-  "static": [
-    {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
-    }
-  ],
   "regeneration": [
     {
       "id": "technical-assessment-2-technical-assessment-questions",
@@ -28015,25 +30376,7 @@
       "category": "QnA"
     }
   ],
-  "consuming": [
-    {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
-    }
-  ],
   "notified": [
-    {
-      "id": "technical-assessment-2-technical-assessment-questions",
-      "file": "tech-assessment-2.md",
-      "section": "Technical Assessment Questions",
-      "documentTitle": "Technical Assessment 2",
-      "category": "QnA"
-    }
-  ],
-  "produces": [
     {
       "id": "technical-assessment-2-technical-assessment-questions",
       "file": "tech-assessment-2.md",
@@ -28500,29 +30843,6 @@
       "category": "QnA"
     }
   ],
-  "typescript": [
-    {
-      "id": "tools-eslint",
-      "file": "tools.md",
-      "section": "ESLint",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    },
-    {
-      "id": "tools-zod-valibot",
-      "file": "tools.md",
-      "section": "Zod / Valibot",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    },
-    {
-      "id": "tools-useful-cli-commands",
-      "file": "tools.md",
-      "section": "Useful CLI Commands",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    }
-  ],
   "code-quality": [
     {
       "id": "tools-eslint",
@@ -28662,15 +30982,6 @@
       "id": "tools-useful-cli-commands",
       "file": "tools.md",
       "section": "Useful CLI Commands",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    }
-  ],
-  "basic": [
-    {
-      "id": "tools-autocannon",
-      "file": "tools.md",
-      "section": "Autocannon",
       "documentTitle": "Tools",
       "category": "QnA"
     }
@@ -28876,22 +31187,6 @@
       "category": "QnA"
     }
   ],
-  "runtime": [
-    {
-      "id": "tools-zod-valibot",
-      "file": "tools.md",
-      "section": "Zod / Valibot",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    },
-    {
-      "id": "tools-redux-toolkit",
-      "file": "tools.md",
-      "section": "Redux Toolkit",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    }
-  ],
   "schema": [
     {
       "id": "tools-zod-valibot",
@@ -28911,15 +31206,6 @@
     }
   ],
   "failure": [
-    {
-      "id": "tools-zod-valibot",
-      "file": "tools.md",
-      "section": "Zod / Valibot",
-      "documentTitle": "Tools",
-      "category": "QnA"
-    }
-  ],
-  "handled": [
     {
       "id": "tools-zod-valibot",
       "file": "tools.md",
@@ -29407,22 +31693,6 @@
       "id": "typescript-discriminated-union",
       "file": "typescript.md",
       "section": "Discriminated Union",
-      "documentTitle": "TypeScript",
-      "category": "Angular/Typescript"
-    }
-  ],
-  "union": [
-    {
-      "id": "typescript-discriminated-union",
-      "file": "typescript.md",
-      "section": "Discriminated Union",
-      "documentTitle": "TypeScript",
-      "category": "Angular/Typescript"
-    },
-    {
-      "id": "typescript-union-type",
-      "file": "typescript.md",
-      "section": "Union Type",
       "documentTitle": "TypeScript",
       "category": "Angular/Typescript"
     }
