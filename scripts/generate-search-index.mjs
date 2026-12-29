@@ -78,7 +78,7 @@ for (const file of files) {
 await fs.mkdir(path.dirname(outputFile), { recursive: true });
 await fs.writeFile(outputFile, `${JSON.stringify(records, null, 2)}\n`);
 
-const keywordIndex = {};
+const keywordIndex = Object.create(null);
 for (const record of records) {
   for (const keyword of record.keywords) {
     const normalized = String(keyword).toLowerCase().trim();
