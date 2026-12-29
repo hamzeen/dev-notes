@@ -3,7 +3,7 @@ title: Breadth First Search
 slug: breadth-first-search
 date: 2026-09-02
 author: Hamzeen Hameem
-category: xDSA
+category: X-Algorithms
 summary: Quick reference for Breadth First Search (BFS) in Java.
 keywords: [breadth first search, bfs, java, tree traversal, queue, dsa]
 ---

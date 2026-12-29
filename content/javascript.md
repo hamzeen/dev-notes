@@ -3,7 +3,7 @@ title: JavaScript Concepts
 slug: javascript
 date: 2026-08-12
 author: Hamzeen Hameem
-category: Frontend
+category: A-Frontend
 summary: Core JavaScript concepts for quick technical discussions.
 keywords: [javascript, closure, scope, event loop, execution context, arrow functions, Node.js]
 ---

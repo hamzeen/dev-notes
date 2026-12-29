@@ -3,7 +3,7 @@ title: Sliding Window
 slug: sliding-window
 date: 2026-08-28
 author: Hamzeen Hameem
-category: xDSA
+category: X-Algorithms
 summary: Data Structure and algorithms.
 keywords: [java, DSA, sliding window]
 ---

@@ -3,7 +3,7 @@ title: Depth First Search
 slug: depth-first-search
 date: 2026-09-02
 author: Hamzeen Hameem
-category: xDSA
+category: X-Algorithms
 summary: Quick reference for Depth First Search (DFS) in Java.
 keywords: [depth first search, dfs, java, tree traversal, recursion, dsa]
 ---

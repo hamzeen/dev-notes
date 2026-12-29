@@ -16,7 +16,7 @@ A keyboard-first personal knowledge base for searching technical Markdown notes 
 
 ```text
 /                         Search landing page
-/category/frontend        Files in a category
+/category/a-frontend      Files in a category
 /notes/react              Complete Markdown file
 /notes/react#closures     Exact section within a file
 ```

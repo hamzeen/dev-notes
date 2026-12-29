@@ -3,7 +3,7 @@ title: Inflight Movies
 slug: inflight-movies
 date: 2026-08-28
 author: Hamzeen Hameem
-category: xDSA
+category: X-Algorithms
 summary: Sort + two pointer algorithm.
 keywords: [java, DSA, Sort + Two pointer]
 ---

@@ -3,7 +3,7 @@ title: "DB Transaction"
 slug: "db-transaction"
 date: 2026-08-13
 author: Hamzeen Hameem
-category: "Backend"
+category: X-SQL
 summary: "A concise note on database transactions, COMMIT, ROLLBACK, and atomic multi-query operations."
 keywords:
     - database

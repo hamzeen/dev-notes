@@ -10,13 +10,12 @@ keywords:
         java,
         hashmap,
         concurrenthashmap,
-        circuit breaker,
-        repository pattern,
+        caching,
+        computeIfAbsent,
         virtual threads,
         completablefuture,
         final,
         finally,
-        n+1,
     ]
 ---
 
@@ -38,9 +37,59 @@ keywords:
 | **Thread safety** | No                                | Yes                    |
 | **Null values**   | Allows one null key + null values | No null keys or values |
 
-### Circuit Breaker Pattern
+### API Caching with ConcurrentHashMap
 
-- Stops calling a **failing service** temporarily -> Prevents cascading failures & allows recovery.
+In a Spring backend, multiple Tomcat threads can access the cache concurrently. Use `ConcurrentHashMap` instead of a plain `HashMap` to make these concurrent cache operations thread-safe.
+
+```java
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.function.Supplier;
+
+public class ApiCache<T> {
+    private final ConcurrentHashMap<String, T> cache = new ConcurrentHashMap<>();
+
+    public T get(String key, Supplier<T> apiCall) {
+        return cache.computeIfAbsent(key, k -> apiCall.get());
+    }
+
+    public void clear() {
+        cache.clear();
+    }
+}
+```
+
+Usage:
+
+```java
+ApiCache<Movie> cache = new ApiCache<>();
+Movie movie = cache.get("movie-123", () -> movieApi.getMovie("123"));
+```
+
+Flow:
+
+```text
+Request
+   ↓
+cache.get("movie-123")
+   ↓
+Exists? ── Yes → Return cached value
+   │
+   No
+   ↓
+Call external API
+   ↓
+Store response in ConcurrentHashMap
+   ↓
+Return response
+```
+
+For a missing key, `computeIfAbsent` calls the supplier and stores its non-null result atomically. Other callers requesting the same key can reuse that result.
+
+```java
+cache.computeIfAbsent(key, k -> apiCall.get());
+```
+
+Repeated requests for the same key can reuse the cached response. In production, add a TTL and maximum cache size or use Caffeine because this simple map can otherwise grow indefinitely.
 
 ### Second Highest Salary
 
@@ -63,11 +112,6 @@ char result = s.chars()
     .findFirst().orElseThrow(); // result: => 'w'
 ```
 
-### Repository Pattern
-
-- Separates **data-access logic** from business logic.
-- Service depends on a repository instead of querying the DB directly.
-
 ### CompletableFuture
 
 - Runs async tasks without blocking the calling thread.
@@ -85,8 +129,3 @@ CompletableFuture.supplyAsync(() -> loadData());
 ```java
 Thread.startVirtualThread(() -> doWork());
 ```
-
-### Database Optimization
-
-- **Indexes** — speed up frequently queried columns.
-- **Avoid N+1** — fetch related data efficiently, e.g. `JOIN FETCH`.

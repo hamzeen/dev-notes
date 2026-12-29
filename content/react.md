@@ -3,7 +3,7 @@ title: React Concepts
 slug: react
 date: 2026-08-12
 author: Hamzeen Hameem
-category: Frontend
+category: A-Frontend
 summary: React concepts and common template patterns.
 keywords: [react, conditional rendering, map, lists, abort controller, suspense, templates]
 ---

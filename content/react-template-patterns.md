@@ -3,7 +3,7 @@ title: "react template patterns"
 slug: react-template-patterns
 date: 2026-08-13
 author: Hamzeen Hameem
-category: "Frontend"
+category: "A-Frontend"
 summary: Common React JSX template patterns for conditional rendering, lists, fallbacks, props, and CSS classes.
 keywords: [react, jsx, template patterns, conditional rendering, map, lists]
 ---

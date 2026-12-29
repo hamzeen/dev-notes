@@ -3,14 +3,13 @@ title: SQL Inner Join
 slug: sql-join
 date: 2026-08-13
 author: Hamzeen Hameem
-category: Backend
+category: X-SQL
 summary: A practical SQL INNER JOIN example using customers and orders, including the source tables, query, and resulting rows.
 keywords:
     - sql
     - inner join
     - database
     - relational database
-    - backend
 ---
 
 An `INNER JOIN` combines rows from two tables and returns only the rows where the specified columns match.

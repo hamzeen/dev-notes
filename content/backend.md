@@ -6,7 +6,7 @@ author: Hamzeen Hameem
 category: Backend
 summary: Practical backend architecture patterns and trade-offs.
 keywords:
-    [backend, caching, idempotency, N+1 query, thread safety, race conditions, pessimistic locking]
+    [backend, caching, idempotency, circuit breaker, cache-aside, expiry, invalidation]
 ---
 
 ### Idempotency
@@ -28,100 +28,14 @@ Idempotency-Key: payment-8f47c2a1
 }
 ```
 
-### N+1 Query Problem
+### Circuit Breaker Pattern
 
-The N+1 problem occurs when one query loads a list of parent records and then an additional query runs for every parent. This increases database round trips as the result set grows.
-
-**Scenario:** One query loads all customers, followed by one query per customer to load their orders.
-
-**Solution:** Fetch the customers and their orders in a single query using a join.
-
-```sql
-SELECT
-  customers.id,
-  customers.name,
-  orders.id AS order_id,
-  orders.product
-FROM customers
-LEFT JOIN orders
-  ON orders.customer_id = customers.id;
-```
-
-### Race Condition: Pessimistic Locking
-
-A race condition occurs when concurrent requests read the same state and attempt conflicting updates. Without protection, both requests may appear valid and create an incorrect result.
-
-**Scenario:** Two passengers try to book the last available seat on the same flight at the same time.
-
-**Solution:** Lock the seat row inside a transaction so only one request can check and reserve it at a time.
-
-```sql
-BEGIN;
-
-SELECT id, status
-FROM flight_seats
-WHERE flight_id = 101 AND seat_number = '12A'
-FOR UPDATE;
-
-UPDATE flight_seats
-SET status = 'BOOKED', passenger_id = 501
-WHERE flight_id = 101
-  AND seat_number = '12A'
-  AND status = 'AVAILABLE';
-
-COMMIT;
-```
+A circuit breaker temporarily stops calls to a failing service to prevent cascading failures and give the service time to recover.
 
 ### Caching Strategies
 
-Cache-aside keeps application code in control: read the cache first, load from the source on a miss, and then populate the cache. Always define expiry and invalidation behavior.
+Cache-aside keeps application code in control: read the cache first, load from the source on a miss, and then populate the cache.
 
-In a Spring backend, multiple Tomcat threads can access the cache concurrently. Use `ConcurrentHashMap` instead of a plain `HashMap` to make these concurrent cache operations thread-safe.
+**Expiry:** Set a time to live (TTL) based on how long readers can tolerate stale data.
 
-```java
-import java.util.*;
-public class ApiCache<T> {
-    private final Map<String, T> cache = new ConcurrentHashMap<>();
-
-    public T get(String key, Supplier<T> apiCall) {
-        return cache.computeIfAbsent(key, k -> apiCall.get());
-    }
-
-    public void clear() {
-        cache.clear();
-    }
-}
-```
-
-Usage:
-
-```java
-ApiCache<Movie> cache = new ApiCache<>();
-Movie movie = cache.get("movie-123", () -> movieApi.getMovie("123"));
-```
-
-Flow:
-
-```text
-Request
-   ↓
-cache.get("movie-123")
-   ↓
-Exists? ── Yes → Return cached value
-   │
-   No
-   ↓
-Call external API
-   ↓
-Store response in ConcurrentHashMap
-   ↓
-Return response
-```
-
-The key line is:
-
-```java
-cache.computeIfAbsent(key, k -> apiCall.get());
-```
-
-Repeated requests for the same key can reuse the cached response. In production, add a TTL and maximum cache size or use Caffeine because this simple map can otherwise grow indefinitely.
+**Invalidation:** When a write succeeds, remove the affected cache entry so the next read loads the updated value. For example, after editing a movie, invalidate its cached details.

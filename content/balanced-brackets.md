@@ -3,7 +3,7 @@ title: Balanced Brackets
 slug: balanced-brackets
 date: 2026-08-28
 author: Hamzeen Hameem
-category: xDSA
+category: X-Algorithms
 summary: Sort + two pointer algorithm.
 keywords: [java, DSA, balanced paranthese]
 ---

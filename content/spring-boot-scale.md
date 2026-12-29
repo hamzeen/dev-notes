@@ -12,8 +12,6 @@ keywords:
         load testing,
         vertical scaling,
         tomcat,
-        hikariCP,
-        database connection pool,
         throughput,
         latency,
         autocannon,
@@ -41,21 +39,6 @@ Required Concurrency
 
 Tomcat therefore needs at least approximately `17` workers. Its cap is around `200`.
 
-### Estimate Database Connections
-
-The request may take `200 ms` overall but hold a database connection for only part of that time. Assume the worst representative request holds a connection for `50 ms`.
-
-```text
-Required database connections
-= RPS × connection-hold time in seconds
-= 83 × 0.05
-≈ 4.15 connections
-```
-
-A HikariCP pool of `10` connections could theoretically cover this concurrency. A larger pool should be introduced only when monitoring shows that requests are waiting for connections and the database can accept more work.
-
-These calculations show that `5,000 requests per minute` is plausible; they do not prove that the backend can sustain it.
-
 ### Load-Test the Current Backend
 
 Run the backend in a production-like env and gradually increase concurrent traffic.
@@ -71,8 +54,7 @@ Record the following:
 - Error and timeout rates
 - CPU, memory and garbage collection
 - Busy Tomcat threads
-- Active and pending Hikari connections
-- Database CPU and slow queries
+- Database response time
 
 The practical capacity limit is reached when latency, errors, or resource usage becomes unacceptable—not simply at the highest observed RPS.
 
@@ -81,8 +63,7 @@ The practical capacity limit is reached when latency, errors, or resource usage 
 ```text
 High CPU                 → optimize code or add CPU cores
 Tomcat threads saturated → increase worker threads carefully
-Hikari pool exhausted    → optimize queries, then review the pool size
-Slow database queries    → add indexes, improve joins or remove N+1 queries
+Slow database queries    → review the query plan
 Repeated read requests   → cache published quizzes
 High memory or GC        → reduce allocations or increase heap if justified
 ```
@@ -97,23 +78,17 @@ To scale the same instance toward `20,000 requests per minute`:
 Required Concurrency
 = 333 × 0.2
 ≈ 67 Tomcat threads
-
-Required database connections
-= 333 × 0.05
-≈ 16.65 connections
 ```
 
-This suggests that approximately `67` simultaneously active request threads and `17` busy database connections may be required under these assumptions.
-
-Keep buffer rather than configuring exactly at the calculated limit — therefore, `150` Tomcat threads and a Hikari pool of `25`.
+At this request duration, about `67` Tomcat threads would be busy on average. The configuration below allows up to `150` workers to accommodate bursts.
 
 ### Vertically Scale the Backend
 
-1. Optimize the slowest queries and remove N+1 queries.
+1. Optimize the slowest operations.
 2. Cache safe, read-heavy operations such as retrieving published quizzes.
 3. Increase CPU and memory where monitoring shows saturation.
 4. Tune Tomcat worker threads for the required concurrency.
-5. Tune HikariCP without exceeding the database's connection capacity.
+5. Check connection demand separately using the Database Connection Pooling note.
 6. Repeat the same load test and compare p95 latency, errors and resource usage.
 
 ### Spring Boot Configuration
@@ -125,15 +100,8 @@ server:
             max: 150
             min-spare: 20
         accept-count: 100
-
-spring:
-    datasource:
-        hikari:
-            maximum-pool-size: 25
-            minimum-idle: 10
-            connection-timeout: 3000
 ```
 
 ### Interview Approach
 
-> Convert the target to RPS, calculate thread demand from the complete request time, and calculate connection demand from the database connection-hold time. Then load-test the most expensive representative requests, tune the observed bottleneck, and test again. To support 20,000 requests per minute, the instance must sustain approximately 333 RPS within the agreed latency and error limits.
+> Convert the target to RPS, calculate thread demand from the complete request time, and check connection demand separately. Then load-test the most expensive representative requests, tune the observed bottleneck, and test again. To support 20,000 requests per minute, the instance must sustain approximately 333 RPS within the agreed latency and error limits.
