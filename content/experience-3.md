@@ -32,8 +32,6 @@ The questions and MCQ options are reconstructed from post-assessment recollectio
 6. [Node.js — Worker Threads](#6-nodejs--worker-threads)
 7. JavaScript — Object references
 
----
-
 ### 1. `this` in callbacks
 
 A `ShoppingCart` class accepts an array of products and a tax rate through its constructor. Its `getTotal()` method should calculate the total price including tax, but the implementation throws an error. Identify and fix the issue.
