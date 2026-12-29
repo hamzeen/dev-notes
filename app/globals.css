@@ -166,6 +166,7 @@ main::after {
     width: min(390px, 90vw);
     padding: 30px 25px;
     overflow-y: auto;
+    overscroll-behavior-y: contain;
     background: #fffdf9;
     box-shadow: -25px 0 80px #2c20162b;
     transform: translateX(105%);
